@@ -1,0 +1,192 @@
+:root {
+  --canvas: #f4f3ef;
+  --white: #ffffff;
+  --navy: #102a43;
+  --blue: #2764d8;
+  --blue-deep: #184cae;
+  --blue-soft: #eaf1ff;
+  --teal: #147d78;
+  --teal-soft: #e5f4f1;
+  --sky: #eaf4fb;
+  --muted: #607386;
+  --line: #d9e0e5;
+  --danger: #b64242;
+  --shadow: 0 14px 34px rgb(26 53 79 / 8%);
+  --radius: 20px;
+  --font-sans:
+    Pretendard, 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--navy);
+  background: var(--canvas);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app,
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+html {
+  min-width: 1180px;
+  background: var(--canvas);
+}
+
+body {
+  min-width: 1180px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 92% 4%, rgb(39 100 216 / 8%), transparent 360px), var(--canvas);
+  color: var(--navy);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+svg {
+  display: block;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(39 100 216 / 35%);
+  outline-offset: 3px;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 1160px;
+  margin-inline: auto;
+}
+
+.page {
+  padding-top: 58px;
+}
+
+.page-heading {
+  display: flex;
+  margin-bottom: 32px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.page-heading h1 {
+  margin-bottom: 10px;
+  font-size: 40px;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.page-heading p {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.status-message,
+.error-message {
+  display: flex;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  align-items: center;
+  background: rgb(255 255 255 / 72%);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.error-message {
+  border-color: rgb(182 66 66 / 25%);
+  background: #fff5f4;
+  color: var(--danger);
+}
+
+.section-title {
+  margin-bottom: 18px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.el-button {
+  --el-button-font-weight: 650;
+  --el-border-radius-base: 11px;
+  min-height: 42px;
+}
+
+.el-button.is-circle {
+  width: 42px;
+  min-width: 42px;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--blue);
+  --el-button-border-color: var(--blue);
+  --el-button-hover-bg-color: var(--blue-deep);
+  --el-button-hover-border-color: var(--blue-deep);
+}
+
+.el-input {
+  --el-input-height: 46px;
+  --el-input-bg-color: var(--white);
+  --el-input-border-color: var(--line);
+  --el-input-hover-border-color: #a9b9c6;
+  --el-input-focus-border-color: var(--blue);
+  --el-input-text-color: var(--navy);
+  --el-input-placeholder-color: #8998a5;
+}
+
+.el-card {
+  --el-card-border-color: var(--line);
+  border-radius: var(--radius);
+}
+
+.el-loading-mask {
+  border-radius: inherit;
+  background: rgb(255 255 255 / 82%);
+}
